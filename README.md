@@ -27,7 +27,7 @@ The programme covered six key areas:
 
 ## Projects and Practical Applications
 
-As part of the programme, I built seven interactive projects applying probability concepts to different real-world and illustrative scenarios.
+As part of the programme, I built nine interactive projects applying probability concepts to different real-world and illustrative scenarios.
 
 1. **Planet Hunters:** Exploring how changes in stellar brightness can help identify potential planets.
 2. **The AI Doctor:** Investigating AI confidence and the reliability of model-generated answers in a healthcare scenario.
