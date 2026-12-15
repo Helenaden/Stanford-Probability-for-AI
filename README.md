@@ -2,7 +2,7 @@
 
 **Programme:** Probability for Artificial Intelligence (PAI)  
 **Institution:** Stanford University  
-**Completion:** October 2026  
+**Completion:** November 2026  
 **Duration:** Six weeks  
 **Portfolio:** [View my Stanford Probability for AI Portfolio](https://pai.stanford.edu/pai1/portfolio/tm6JsXU5bqNHkgalW4KujgjKaCG2)
 
